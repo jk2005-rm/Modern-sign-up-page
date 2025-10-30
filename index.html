@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+    <title>Sign-in Page</title>
+</head>
+<body>
+    <div class="container" id="container">
+        <div class="box sign-in">
+            
+            <form>
+                <h1>Sign In</h1>
+                <div class="icons">
+                    <a href="https://www.github.com" class="icon"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com" class="icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://www.facebook.com" class="icon"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.google.com" class="icon"><i class="fa-brands fa-google-plus-g"></i></a>
+                </div>
+                <input type="email" id="email" placeholder="Email" required>
+                <input type="password" id="password" placeholder="Password" required>
+                <a href="#">Forget Your Password?</a>
+                <button>SIGN IN</button>
+            </form>
+        </div>
+        <div class="box sign-up">
+            
+            <form>
+                <h1>Create Account</h1>
+                <div class="icons">
+                    
+                    <a href="https://www.github.com" class="icon"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com" class="icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://www.facebook.com" class="icon"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.google.com" class="icon"><i class="fa-brands fa-google-plus-g"></i></a>
+                </div>
+                <input type="text" id="name" placeholder="Name" required>
+                <input type="email" id="email" placeholder="Email" required>
+                <input type="password" id="password" placeholder="Password" required>
+                <button>SIGN UP</button>
+            </form>
+        </div>
+        <div class="toggle-container">
+            <div class="toggle">
+                <div class="toggle-panel toggle-right">
+                    <h1>Hello, Dear!</h1>
+                    <p>Kindly complete your registration with the necessary personal details to gain access to all site functionalities.</p>
+                    <button class="hidden" id="register">SIGN UP</button>
+                </div>
+                <div class="toggle-panel toggle-left">
+                    <h1>Welcome, Dear!</h1>
+                    <p>Kindly input your personal details to authenticate and gain access to the full range  of features and funtionalities on the platform.</p>
+                    <button class="hidden" id="login">SIGN IN</button>
+                </div>
+            </div>
+        </div>
+    </div>
+<script src="app.js"></script>    
+</body>
+</html>
